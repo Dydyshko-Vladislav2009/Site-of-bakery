@@ -1,0 +1,132 @@
+body{
+	font-size: 35px;
+	color: white;
+	font-family: 'Inter', sans-serif;
+	background-color: #343536;
+}
+/*img{
+	width: 100px;
+}*/
+a{
+	color: white;
+}
+.links{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 50px;
+}
+h1{
+	color: white;
+	font-family:"Kiwi Maru";
+	padding-left: 100px;
+	padding-top: 170px;
+	font-size: 80px;
+}
+.BAKERYEUROPE{
+	width: 550px;
+	margin-top: 60px;
+}
+.BAKERYEUROPE1{
+	display: flex;
+	justify-content: space-around;
+	gap: 180px;
+}
+.Aboutcompany{
+	display: flex;
+	margin-top: 50px;
+	justify-content: space-around;
+}
+.biglogo{
+	width: 400px;
+}
+.txt1{
+	padding-top: 80px;
+	padding-left: 30px;
+}
+.menu{
+	margin-top: 50px;
+}
+.photo1{
+	display: flex;
+	justify-content: space-evenly;
+	flex-wrap: wrap;
+	gap: 150px;
+}
+.photo2{
+	width: 350px;
+}
+.photo{
+	width: 300px;
+}
+.t{
+	padding-left: 80px;
+}
+.e, .candd{
+	padding-left: 20px;
+}
+.photo1>div>a{
+	display: block;
+}
+p,h2, h3{
+	text-align: center;
+	font-family: "Alegreya";
+}
+li>p{
+	text-align: left;
+}
+.l{
+	width: 200px;
+}
+.partners{
+	width: 300px;
+}
+.q{
+	width: 150px;
+	height: 150px;
+}
+.sp1{
+	list-style-type: none;
+	border: 3px solid black;
+	border-radius: 40px 40px;
+	line-height: 80px;
+	padding-right: 30px;
+	padding-top: 20px;
+	width: 45%;
+    margin: 0 auto;
+}
+.sp1>li{
+	display: flex;
+	gap: 50px;
+}
+iframe{
+	width: 60%;
+}
+.footer{
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+	justify-content: center;
+	text-align: center;
+	grid-auto-rows: minmax(100px, auto);
+	margin-bottom: 100px;
+}
+
+.end{
+	display: flex;
+	justify-content: space-around;
+}
+.footer>div{
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 30px;
+}
+.ssylki{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	justify-content: center;
+}
+.patners2{
+	display: flex;
+	justify-content: space-evenly;
+	
+}
